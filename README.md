@@ -70,6 +70,18 @@ The engineering background is still the part I use most. It is what makes me ask
 
 <br/>
 
+## Featured Projects
+
+| Project | What it is | Stack |
+| --- | --- | --- |
+| **[FinBench-10K](https://github.com/AdhamKhouly/FinBench-10K)** · [live site](https://finbench-10k.vercel.app) | Benchmark of LLM accuracy, cost and latency on SEC 10-K questions across no-context, full-document, RAG and oracle-context setups, with a rule-based scorer and an LLM judge. BU BA808 team project. | Vertex AI (Gemini), embeddings, n8n, Python, Next.js |
+| **[phone-ai-assistant](https://github.com/AdhamKhouly/phone-ai-assistant)** | Local voice agent that answers and places phone calls for a deaf user: streaming speech-to-text, a local LLM and text-to-speech, controlled from Discord, with a latency benchmark across models. | Python, whisper.cpp, Ollama, Kokoro, Silero VAD |
+| **[ai-cloud-assistant](https://github.com/AdhamKhouly/ai-cloud-assistant)** | Architecture write-up of a Discord study assistant: cloud control plane plus local worker, intent routing, source provenance, deadline extraction and weekly notes that rebuild when sources change. | Python, SQLite, Oracle Cloud, Tailscale |
+| **[lumo-data-analyst](https://github.com/AdhamKhouly/lumo-data-analyst)** | Tool-calling analyst over weekly Excel reports: Claude picks the function, Python and DuckDB compute every number and return the source cell. | Python, Claude API, DuckDB, Discord |
+| **[who-should-the-bank-call](https://github.com/AdhamKhouly/who-should-the-bank-call)** · [live site](https://who-should-the-bank-call.vercel.app) | Ranking 41,188 telemarketing calls so a quarter of the calls reaches two thirds of subscribers, including a time-split test that reverses the model ranking. BU BA810 team project. | scikit-learn, pandas, React |
+
+<br/>
+
 ## Tech Stack
 
 ### Programming & Data
